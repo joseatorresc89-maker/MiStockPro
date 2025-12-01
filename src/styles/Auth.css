@@ -1,0 +1,82 @@
+/* CONTENEDOR GENERAL */
+.auth-container {
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* TITULO */
+.auth-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin-bottom: 18px;
+}
+
+/* INPUTS */
+.auth-input {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #A5AE99;
+  border-radius: 12px;
+  font-size: 15px;
+  background: #FFFFFF;
+  color: #1A1A1A;
+}
+
+/* ERROR */
+.auth-error {
+  color: #b30000;
+  font-size: 14px;
+  margin-top: -6px;
+}
+
+/* OK */
+.auth-ok {
+  color: #2e7d32;
+  font-size: 14px;
+  margin-top: -6px;
+}
+
+/* BOTÓN PRIMARIO */
+.btn-primary {
+  width: 100%;
+  padding: 14px;
+  background-color: #556B2F; /* verde militar */
+  color: #FFFFFF;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  transition: 0.2s ease;
+}
+
+.btn-primary:active {
+  transform: scale(0.97);
+  background-color: #4A5F29;
+}
+
+/* BOTÓN SECUNDARIO */
+.btn-secondary {
+  width: 100%;
+  padding: 14px;
+  background-color: #FFFFFF;
+  color: #556B2F; /* verde militar */
+  border: 2px solid #556B2F;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  transition: 0.2s ease;
+}
+
+.btn-secondary:active {
+  transform: scale(0.97);
+  background-color: #F2F5EB; /* oliva suave */
+}

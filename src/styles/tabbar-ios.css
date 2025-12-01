@@ -1,0 +1,194 @@
+/* ——————————————————————————————
+      TABBAR ULTRA IOS 26
+   —————————————————————————————— */
+
+.tabbar-container {
+  width: 100%;
+  position: fixed;
+  bottom: 14px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.tabbar {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(22px);
+  border-radius: 22px;
+  padding: 10px 14px;
+  display: flex;
+  gap: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.tab-item {
+  position: relative;
+  min-width: 65px;
+  padding: 8px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  color: #1f2937;
+  font-weight: 600;
+  border-radius: 16px;
+  transition: transform 0.2s ease;
+}
+
+/* Efecto bounce pequeño al tocar */
+.tab-item:active {
+  transform: scale(0.88);
+}
+
+/* Íconos */
+.tab-icon {
+  font-size: 1.3rem;
+  z-index: 3;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.tab-label {
+  font-size: 0.7rem;
+  z-index: 3;
+}
+
+/* ————————————————
+    BURBUJA ANIMADA
+   ———————————————— */
+.active-bubble {
+  position: absolute;
+  width: 62px;
+  height: 50px;
+  background: linear-gradient(135deg, #1e8bff, #36c1ff);
+  border-radius: 18px;
+  filter: drop-shadow(0 6px 14px rgba(30, 139, 255, 0.5));
+
+  animation: bubble-pop 0.38s ease;
+  z-index: 1;
+}
+
+/* Animación de aparición */
+@keyframes bubble-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.6);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-3px) scale(1.05);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Cuando está activo: icono sube un poquito */
+.tab-item.active .tab-icon {
+  transform: translateY(-3px);
+  filter: brightness(1.2);
+}
+
+/* Glow suave */
+.tab-item.active {
+  color: white;
+}
+
+/* ————————————————
+    RESPONSIVE
+   ———————————————— */
+@media (min-width: 769px) {
+  .tabbar-container {
+    display: none;
+  }
+}
+
+/* ——————————————————————————————
+      GLASS PRO MAX — iOS 26 STYLE
+   —————————————————————————————— */
+
+.tabbar {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(24px) saturate(140%);
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
+  border-radius: 26px;
+  padding: 12px 18px;
+  border: 1.2px solid rgba(255, 255, 255, 0.35);
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.16),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.25),
+    inset 0 0 12px rgba(255, 255, 255, 0.22);
+  position: relative;
+}
+
+/* Efecto brillo lateral (Apple Wallet) */
+.tabbar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 26px;
+  background: linear-gradient(
+    115deg,
+    rgba(255, 255, 255, 0.15) 0%,
+    rgba(255, 255, 255, 0.03) 42%,
+    rgba(255, 255, 255, 0.18) 100%
+  );
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.9;
+}
+
+/* ICONOS — Elevación estilo Apple */
+.tab-item .tab-icon {
+  filter: drop-shadow(0 4px 8px rgba(0,0,0,0.20));
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+/* ACTIVO — brillo Glass Pro Max */
+.tab-item.active .tab-icon {
+  transform: translateY(-4px) scale(1.08);
+  filter: drop-shadow(0 6px 14px rgba(30, 139, 255, 0.45));
+}
+
+/* BURBUJA — Glass Pro Max Edition */
+.active-bubble {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.55),
+    rgba(255, 255, 255, 0.22)
+  );
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.45);
+  box-shadow:
+    0 6px 18px rgba(0,0,0,0.25),
+    inset 0 0 18px rgba(255,255,255,0.45);
+  animation: glass-pop 0.35s ease;
+}
+
+/* Pop suave */
+@keyframes glass-pop {
+  0%   { transform: scale(0.7) translateY(6px); opacity: 0; }
+  60%  { transform: scale(1.07) translateY(-2px); opacity: 1; }
+  100% { transform: scale(1) translateY(0); }
+}
+
+/* TAB ITEM (Glass Touch Response) */
+.tab-item {
+  transition: transform 0.15s ease, filter 0.2s ease;
+}
+
+.tab-item:active {
+  transform: scale(0.92);
+  filter: brightness(1.15);
+}
+
+/* LABEL */
+.tab-label {
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}

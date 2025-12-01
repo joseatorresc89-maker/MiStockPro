@@ -1,0 +1,51 @@
+.settings-container {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 32px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.settings-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: #1a1a1a;
+}
+
+.settings-section {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.settings-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.settings-item + .settings-item {
+  border-top: 1px solid #e5e7eb;
+}
+
+.settings-item:hover {
+  background: #f8fafc;
+}
+
+.arrow {
+  color: #9ca3af;
+  font-size: 18px;
+}
+
+.logout-btn {
+  margin-top: 8px;
+}

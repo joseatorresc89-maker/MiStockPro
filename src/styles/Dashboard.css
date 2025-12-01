@@ -1,0 +1,63 @@
+.dash-container {
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.dash-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.dash-subtitle {
+  margin-top: 4px;
+  font-size: 16px;
+  color: #556b2f; /* verde militar */
+}
+
+/* GRID */
+.dash-grid {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* TARJETAS */
+.dash-card {
+  background: #ffffff;
+  border: 2px solid #a5ae99;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: 0.2s ease;
+}
+
+.dash-card:hover {
+  transform: scale(1.02);
+  background: #f2f5eb;
+}
+
+.dash-label {
+  font-size: 14px;
+  color: #556b2f;
+}
+
+.dash-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+/* TARJETA AMARILLA – STOCK BAJO */
+.dash-warning {
+  border-color: #b8a94a;
+}
+
+.dash-warning:hover {
+  background: #f3efcb;
+}
